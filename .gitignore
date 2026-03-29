@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.claude/
+tsa_notebook_files/
+notebook.tex
+notebook.log
+notebook.aux
+notebook.out
